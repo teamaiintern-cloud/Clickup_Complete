@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'/>"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scope creep calculator</title>
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#0d0e14;color:#f4f4f6;font-family:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans',Inter,sans-serif;padding:20px}
+  .shell{max-width:1040px;margin:0 auto;display:grid;gap:16px}
+  .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;background:#151722;border:1px solid rgba(255,255,255,.1);border-radius:16px}
+  .badge{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;padding:4px 10px;border-radius:999px;background:rgba(168,85,247,.22);color:#d8b4fe}
+  h1{margin:6px 0 4px;font-size:22px;letter-spacing:-.02em}p{margin:0;color:#a1a7b8;font-size:13.5px;line-height:1.5}
+  .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .card{background:#151722;border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:16px}
+  .poster{width:100%;border-radius:12px;display:block;border:1px solid rgba(255,255,255,.08)}
+  .widget{background:#151722;border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:18px;display:grid;gap:14px}
+  .w-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+  .accent{color:#c084fc;font-weight:800;font-size:15px}
+  .sliders{display:grid;gap:12px}.sliders label{display:grid;gap:6px;font-size:13px;color:#d4d7e0}
+  .sliders input{width:100%;accent-color:#a855f7}
+  .deck-nav{display:flex;align-items:center;gap:8px}.deck-nav button,.tab-b{padding:6px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#f4f4f6;font-size:12px;font-weight:600;cursor:pointer}
+  .tab-b.is-on{background:#a855f7;border-color:#a855f7;color:#fff}
+  .slide-box{padding:16px;border-radius:12px;background:#0d0e14;border:1px solid rgba(255,255,255,.08)}.slide-box h3{margin:0 0 6px;font-size:16px}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .src-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#e4e4e7;font-size:12px;cursor:pointer}
+  .src-pill.is-on{border-color:#a855f7;background:rgba(168,85,247,.18)}
+  .src-pill span{font-weight:700;color:#c084fc;font-size:10.5px;text-transform:uppercase}
+  .prompt{padding:12px 14px;border-radius:10px;background:#0d0e14;border:1px solid rgba(255,255,255,.08);font-size:13px;color:#d4d4d8;margin-top:12px}
+</style><style data-cu-local-fonts>
+body, button, input, select, textarea { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+</style></head><body>
+<div class="shell">
+  <div class="top"><div><span class="badge">Calculator</span><h1>Scope creep calculator</h1><p>The real cost of every quick add, in days and dollars</p></div><span class="badge" style="background:rgba(34,197,94,.18);color:#86efac">Live ClickUp Artifact</span></div>
+  <div class="grid">
+    <div class="card"><img class="poster" src="/assets/cu/scope-creep-calculator.webp" alt="Scope creep calculator"><div class="prompt"><strong>Prompt:</strong> "Show what every quick add since kickoff has cost us in days and budget."</div><div class="pills"><button type="button" class="src-pill is-on" data-src-toggle><span>Doc</span>Project scope</button><button type="button" class="src-pill is-on" data-src-toggle><span>List</span>Change requests</button></div></div>
+    <div class="widget"><div class="w-head"><strong>Interactive Scenario Simulator</strong><span id="sim-out" class="accent">+$42,500 · +11 days</span></div>
+       <div class="sliders">
+         <label>Scope additions / quarter <span id="v1">6</span><input id="s1" type="range" min="1" max="20" value="6"></label>
+         <label>Avg. hours per change <span id="v2">18</span><input id="s2" type="range" min="4" max="60" value="18"></label>
+         <label>Blended hourly rate ($) <span id="v3">165</span><input id="s3" type="range" min="75" max="350" value="165"></label>
+       </div></div>
+       <script>
+         const s1=document.getElementById('s1'),s2=document.getElementById('s2'),s3=document.getElementById('s3');
+         function upd(){ const a=+s1.value,b=+s2.value,c=+s3.value; document.getElementById('v1').textContent=a; document.getElementById('v2').textContent=b; document.getElementById('v3').textContent=c; const cost=a*b*c; const days=Math.max(1,Math.round((a*b)/8)); document.getElementById('sim-out').textContent='+$'+cost.toLocaleString()+' · +'+days+' workdays'; }
+         [s1,s2,s3].forEach(el=>el.addEventListener('input',upd)); upd();
+       </script>
+  </div>
+</div>
+<script>document.querySelectorAll('[data-src-toggle]').forEach(b=>b.onclick=()=>b.classList.toggle('is-on'));</script>
+</body></html>

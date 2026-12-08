@@ -1,0 +1,21 @@
+<!--
+  Based on "Cursor (61758)" by Icons8, released under CC0 1.0.
+  Source: https://commons.wikimedia.org/wiki/File:Cursor_(61758)_-_The_Noun_Project.svg
+  Modified for this project: classic monochrome outline and 32px canvas.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+  <path
+    d="M7 2 19 13.2l-5.8.5 3.3 7.3-2.2 1-3.2-7.4L7 18.5V2Z"
+    fill="#fff"
+    stroke="#fff"
+    stroke-linejoin="miter"
+    stroke-width="3"
+  />
+  <path
+    d="M7 2 19 13.2l-5.8.5 3.3 7.3-2.2 1-3.2-7.4L7 18.5V2Z"
+    fill="#000"
+    stroke="#000"
+    stroke-linejoin="miter"
+    stroke-width="1"
+  />
+</svg>

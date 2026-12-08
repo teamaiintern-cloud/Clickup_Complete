@@ -1,0 +1,684 @@
+[
+  {
+    "id": "halyard-executive-overview",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Executive revenue dashboard",
+    "category": "Dashboard",
+    "subtitle": "Where ARR lands against plan, and why churn is the gap",
+    "prompt": "Show leadership where ARR lands against plan this quarter and what is driving the gap.",
+    "builtFrom": [
+      {
+        "name": "ARR ledger",
+        "type": "List"
+      },
+      {
+        "name": "Retention cohorts",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "Churn log",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/gallery-executive-revenue.webp",
+    "demoUrl": "/assets/artifacts-demos/halyard-executive-overview.html",
+    "detailRoute": "/brain/artifacts/dashboards/halyard-executive-overview/",
+    "remixRoute": "/brain/artifacts/dashboards/halyard-executive-overview/remix/"
+  },
+  {
+    "id": "project-vitals",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Launch health check",
+    "category": "Dashboard",
+    "subtitle": "How late the launch is running, and the three things to fix",
+    "prompt": "What's slipping on the website relaunch, and what needs me?",
+    "builtFrom": [
+      {
+        "name": "Website relaunch",
+        "type": "List"
+      },
+      {
+        "name": "Launch plan",
+        "type": "Doc"
+      },
+      {
+        "name": "#web-launch",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/gallery-sales-pipeline.png",
+    "demoUrl": "/assets/artifacts-demos/project-vitals.html",
+    "detailRoute": "/brain/artifacts/dashboards/project-vitals/",
+    "remixRoute": "/brain/artifacts/dashboards/project-vitals/remix/"
+  },
+  {
+    "id": "q3-revenue-pipeline",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Sales pipeline and forecast",
+    "category": "Report",
+    "subtitle": "Pipeline by stage with a weighted forecast for the quarter",
+    "prompt": "Build a Q3 pipeline report by stage with a weighted forecast and the deals at risk.",
+    "builtFrom": [
+      {
+        "name": "Q3 deals",
+        "type": "List"
+      },
+      {
+        "name": "Account notes",
+        "type": "Doc"
+      },
+      {
+        "name": "Forecast model",
+        "type": "Spreadsheet"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/gallery-launch-health.png",
+    "demoUrl": "/assets/artifacts-demos/q3-revenue-pipeline.html",
+    "detailRoute": "/brain/artifacts/dashboards/q3-revenue-pipeline/",
+    "remixRoute": "/brain/artifacts/dashboards/q3-revenue-pipeline/remix/"
+  },
+  {
+    "id": "fieldstone-leadership-update",
+    "group": "decks",
+    "groupLabel": "Slide decks",
+    "title": "Leadership update",
+    "category": "Slides",
+    "subtitle": "Q3 revenue, retention, and the 2027 outlook for leadership",
+    "prompt": "Turn our Q3 numbers and client wins into a business update for leadership.",
+    "builtFrom": [
+      {
+        "name": "Q3 financials",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "Campaign tracker",
+        "type": "List"
+      },
+      {
+        "name": "Leadership notes",
+        "type": "Doc"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/fieldstone-leadership-update.webp",
+    "demoUrl": "/assets/artifacts-demos/fieldstone-leadership-update.html",
+    "detailRoute": "/brain/artifacts/decks/fieldstone-leadership-update/",
+    "remixRoute": "/brain/artifacts/decks/fieldstone-leadership-update/remix/"
+  },
+  {
+    "id": "everwear-campaign-proposal",
+    "group": "decks",
+    "groupLabel": "Slide decks",
+    "title": "Campaign proposal",
+    "category": "Slides",
+    "subtitle": "A launch plan with budget, timeline, and approvals, from one call",
+    "prompt": "Turn the Glacier discovery call and campaign scope into a client proposal deck.",
+    "builtFrom": [
+      {
+        "name": "Glacier discovery call",
+        "type": "Doc"
+      },
+      {
+        "name": "Campaign scope v3",
+        "type": "Doc"
+      },
+      {
+        "name": "Glacier launch plan",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/everwear-campaign-proposal.webp",
+    "demoUrl": "/assets/artifacts-demos/everwear-campaign-proposal.html",
+    "detailRoute": "/brain/artifacts/decks/everwear-campaign-proposal/",
+    "remixRoute": "/brain/artifacts/decks/everwear-campaign-proposal/remix/"
+  },
+  {
+    "id": "growth-weekly",
+    "group": "decks",
+    "groupLabel": "Slide decks",
+    "title": "Weekly team update",
+    "category": "Slides",
+    "subtitle": "Ten slides on what shipped, built from 47 closed tasks",
+    "prompt": "Turn what the Growth team closed in Sprint 34 into a weekly update deck.",
+    "builtFrom": [
+      {
+        "name": "Sprint 34",
+        "type": "List"
+      },
+      {
+        "name": "Growth standup notes",
+        "type": "Doc"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/growth-weekly.webp",
+    "demoUrl": "/assets/artifacts-demos/growth-weekly.html",
+    "detailRoute": "/brain/artifacts/decks/growth-weekly/",
+    "remixRoute": "/brain/artifacts/decks/growth-weekly/remix/"
+  },
+  {
+    "id": "trip-proposal",
+    "group": "web",
+    "groupLabel": "Web pages",
+    "title": "Trip proposal",
+    "category": "Web page",
+    "subtitle": "A luxury trip proposal with every day priced and a shared ledger",
+    "prompt": "Turn the Larkmoor Castle trip into a scroll-through proposal for two, with every day priced and a cost ledger we can both edit.",
+    "builtFrom": [
+      {
+        "name": "Larkmoor trip brief",
+        "type": "Doc"
+      },
+      {
+        "name": "Larkmoor itinerary",
+        "type": "List"
+      },
+      {
+        "name": "Trip costs",
+        "type": "Spreadsheet"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/trip-proposal.webp",
+    "demoUrl": "/assets/artifacts-demos/trip-proposal.html",
+    "detailRoute": "/brain/artifacts/web/trip-proposal/",
+    "remixRoute": "/brain/artifacts/web/trip-proposal/remix/"
+  },
+  {
+    "id": "tuppence-app-homepage",
+    "group": "web",
+    "groupLabel": "Web pages",
+    "title": "App homepage",
+    "category": "Website",
+    "subtitle": "A homepage that shows the app at work, from the product brief",
+    "prompt": "Turn the Tuppence product brief and member interviews into a homepage for the app.",
+    "builtFrom": [
+      {
+        "name": "Tuppence product brief",
+        "type": "Doc"
+      },
+      {
+        "name": "Member interviews",
+        "type": "Doc"
+      },
+      {
+        "name": "Launch features",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/tuppence-app-homepage.webp",
+    "demoUrl": "/assets/artifacts-demos/tuppence-app-homepage.html",
+    "detailRoute": "/brain/artifacts/web/tuppence-app-homepage/",
+    "remixRoute": "/brain/artifacts/web/tuppence-app-homepage/remix/"
+  },
+  {
+    "id": "agency-landing-page",
+    "group": "web",
+    "groupLabel": "Web pages",
+    "title": "Marketing landing page",
+    "category": "Landing page",
+    "subtitle": "A page for agencies that walks from first brief to renewal",
+    "prompt": "Build our agency landing page from the positioning, style guide and Copy Agent notes.",
+    "builtFrom": [
+      {
+        "name": "Brand style guide",
+        "type": "Doc"
+      },
+      {
+        "name": "Agency positioning",
+        "type": "Doc"
+      },
+      {
+        "name": "Copy Agent review",
+        "type": "Chat"
+      },
+      {
+        "name": "Agency page launch",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/agency-landing-page.webp",
+    "demoUrl": "/assets/artifacts-demos/agency-landing-page.html",
+    "detailRoute": "/brain/artifacts/web/agency-landing-page/",
+    "remixRoute": "/brain/artifacts/web/agency-landing-page/remix/"
+  },
+  {
+    "id": "fernhollow-landing-page",
+    "group": "web",
+    "groupLabel": "Web pages",
+    "title": "Campaign landing page",
+    "category": "Landing page",
+    "subtitle": "One brief, two audiences: an A/B landing page for a cider club",
+    "prompt": "Turn the Fernhollow campaign brief into a landing page with one version for home drinkers and one for bars.",
+    "builtFrom": [
+      {
+        "name": "Fernhollow campaign brief",
+        "type": "Doc"
+      },
+      {
+        "name": "Fernhollow fact sheet",
+        "type": "Doc"
+      },
+      {
+        "name": "First Press launch",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/fernhollow-landing-page.webp",
+    "demoUrl": "/assets/artifacts-demos/fernhollow-landing-page.html",
+    "detailRoute": "/brain/artifacts/web/fernhollow-landing-page/",
+    "remixRoute": "/brain/artifacts/web/fernhollow-landing-page/remix/"
+  },
+  {
+    "id": "team-capacity-planning",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Team capacity planner",
+    "category": "App",
+    "subtitle": "Who is over capacity this week, and the moves that fix it",
+    "prompt": "Build an app that shows who's over capacity this week and simulates rebalancing the work across teams.",
+    "builtFrom": [
+      {
+        "name": "Team workload",
+        "type": "List"
+      },
+      {
+        "name": "Capacity plan",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "#team-leads",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/team-capacity-planning.webp",
+    "demoUrl": "/assets/artifacts-demos/team-capacity-planning.html",
+    "detailRoute": "/brain/artifacts/tools/team-capacity-planning/",
+    "remixRoute": "/brain/artifacts/tools/team-capacity-planning/remix/"
+  },
+  {
+    "id": "scope-creep-calculator",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Scope creep calculator",
+    "category": "Calculator",
+    "subtitle": "The real cost of every quick add, in days and dollars",
+    "prompt": "Show what every quick add since kickoff has cost us in days and budget.",
+    "builtFrom": [
+      {
+        "name": "Project scope",
+        "type": "Doc"
+      },
+      {
+        "name": "Change requests",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/scope-creep-calculator.webp",
+    "demoUrl": "/assets/artifacts-demos/scope-creep-calculator.html",
+    "detailRoute": "/brain/artifacts/tools/scope-creep-calculator/",
+    "remixRoute": "/brain/artifacts/tools/scope-creep-calculator/remix/"
+  },
+  {
+    "id": "client-portal",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Client portal",
+    "category": "Portal",
+    "subtitle": "Approvals, deliverables and milestones for a client, in one place",
+    "prompt": "Build a client portal for the Hollis relaunch with approvals, deliverables and milestones.",
+    "builtFrom": [
+      {
+        "name": "Hollis website relaunch",
+        "type": "List"
+      },
+      {
+        "name": "Hollis statement of work",
+        "type": "Doc"
+      },
+      {
+        "name": "#hollis-client",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/client-portal.webp",
+    "demoUrl": "/assets/artifacts-demos/client-portal.html",
+    "detailRoute": "/brain/artifacts/tools/client-portal/",
+    "remixRoute": "/brain/artifacts/tools/client-portal/remix/"
+  },
+  {
+    "id": "billable-hours-tracker",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Billable hours tracker",
+    "category": "Tracker",
+    "subtitle": "Who is on pace for the 75% billable goal, month by month",
+    "prompt": "Track the team's billable hours against our 75% goal for the quarter.",
+    "builtFrom": [
+      {
+        "name": "Consultant timesheets",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "Client projects",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/billable-hours-tracker.webp",
+    "demoUrl": "/assets/artifacts-demos/billable-hours-tracker.html",
+    "detailRoute": "/brain/artifacts/tools/billable-hours-tracker/",
+    "remixRoute": "/brain/artifacts/tools/billable-hours-tracker/remix/"
+  },
+  {
+    "id": "content-engine",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Content planning calendar",
+    "category": "Planner",
+    "subtitle": "A week of posts drafted from the team's saved ideas",
+    "prompt": "Build a content calendar that drafts this week's posts from our saved ideas.",
+    "builtFrom": [
+      {
+        "name": "Content ideas",
+        "type": "List"
+      },
+      {
+        "name": "Brand voice",
+        "type": "Doc"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/gallery-content-calendar.webp",
+    "demoUrl": "/assets/artifacts-demos/content-engine.html",
+    "detailRoute": "/brain/artifacts/tools/content-engine/",
+    "remixRoute": "/brain/artifacts/tools/content-engine/remix/"
+  },
+  {
+    "id": "budget-approval",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Budget approval",
+    "category": "App",
+    "subtitle": "A $32K roadshow request, priced line by line, ready to approve",
+    "prompt": "Turn Sam's spring roadshow budget into a request leadership can review and approve.",
+    "builtFrom": [
+      {
+        "name": "Spring roadshow plan",
+        "type": "Doc"
+      },
+      {
+        "name": "Roadshow budget",
+        "type": "Spreadsheet"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/budget-approval.webp",
+    "demoUrl": "/assets/artifacts-demos/budget-approval.html",
+    "detailRoute": "/brain/artifacts/tools/budget-approval/",
+    "remixRoute": "/brain/artifacts/tools/budget-approval/remix/"
+  },
+  {
+    "id": "research-engine",
+    "group": "tools",
+    "groupLabel": "Tools",
+    "title": "Customer feedback finder",
+    "category": "Research tool",
+    "subtitle": "Answers about your customers, with every source cited",
+    "prompt": "What do customers actually say about the new editor? Cite the sources.",
+    "builtFrom": [
+      {
+        "name": "Customer interviews",
+        "type": "Doc"
+      },
+      {
+        "name": "#feedback",
+        "type": "Chat"
+      },
+      {
+        "name": "Bug reports",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/gallery-feedback-finder.webp",
+    "demoUrl": "/assets/artifacts-demos/research-engine.html",
+    "detailRoute": "/brain/artifacts/tools/research-engine/",
+    "remixRoute": "/brain/artifacts/tools/research-engine/remix/"
+  },
+  {
+    "id": "everwood-executive-overview",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Executive overview",
+    "category": "Dashboard",
+    "subtitle": "Where Q4 ARR lands against plan, and the bets holding it up",
+    "prompt": "Show leadership where Q4 ARR is landing against plan, and which deals are at risk.",
+    "builtFrom": [
+      {
+        "name": "Q4 bookings",
+        "type": "List"
+      },
+      {
+        "name": "ARR forecast",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "#exec-team",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/everwood-executive-overview.webp",
+    "demoUrl": "/assets/artifacts-demos/everwood-executive-overview.html",
+    "detailRoute": "/brain/artifacts/dashboards/everwood-executive-overview/",
+    "remixRoute": "/brain/artifacts/dashboards/everwood-executive-overview/remix/"
+  },
+  {
+    "id": "artifacts-launch-keynote",
+    "group": "decks",
+    "groupLabel": "Slide decks",
+    "title": "Launch keynote",
+    "category": "Slides",
+    "subtitle": "The Artifacts story, from the keynote notes to Remix",
+    "prompt": "Turn the keynote notes and launch plan into the Artifacts launch deck.",
+    "builtFrom": [
+      {
+        "name": "Artifacts launch",
+        "type": "List"
+      },
+      {
+        "name": "Keynote notes",
+        "type": "Doc"
+      },
+      {
+        "name": "#artifacts-launch",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/artifacts-launch-keynote.webp",
+    "demoUrl": "/assets/artifacts-demos/artifacts-launch-keynote.html",
+    "detailRoute": "/brain/artifacts/decks/artifacts-launch-keynote/",
+    "remixRoute": "/brain/artifacts/decks/artifacts-launch-keynote/remix/"
+  },
+  {
+    "id": "campaign-performance",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Campaign performance",
+    "category": "Dashboard",
+    "subtitle": "Return on ad spend by channel, and where the next budget goes",
+    "prompt": "Show how the Fall Layers campaign performed by channel and how to split the budget for the next one.",
+    "builtFrom": [
+      {
+        "name": "Fall Layers campaign brief",
+        "type": "Doc"
+      },
+      {
+        "name": "Channel spend and revenue",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "Fall Layers launch",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/campaign-performance.webp",
+    "demoUrl": "/assets/artifacts-demos/campaign-performance.html",
+    "detailRoute": "/brain/artifacts/dashboards/campaign-performance/",
+    "remixRoute": "/brain/artifacts/dashboards/campaign-performance/remix/"
+  },
+  {
+    "id": "pulse-survey-results",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Pulse survey results",
+    "category": "Report",
+    "subtitle": "A one-minute team pulse that ends on the whole team's results",
+    "prompt": "Turn our November pulse questions into a one-minute anonymous survey that shows the team's results at the end.",
+    "builtFrom": [
+      {
+        "name": "November pulse questions",
+        "type": "Doc"
+      },
+      {
+        "name": "Pulse responses",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "#people-team",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/pulse-survey-results.webp",
+    "demoUrl": "/assets/artifacts-demos/pulse-survey-results.html",
+    "detailRoute": "/brain/artifacts/dashboards/pulse-survey-results/",
+    "remixRoute": "/brain/artifacts/dashboards/pulse-survey-results/remix/"
+  },
+  {
+    "id": "cohort-retention-chart",
+    "group": "dashboards",
+    "groupLabel": "Dashboards & reports",
+    "title": "Cohort retention chart",
+    "category": "Report",
+    "subtitle": "How the new onboarding lifted month-three retention to 41%",
+    "prompt": "Chart our 2026 learner cohorts and show whether the June onboarding change improved retention.",
+    "builtFrom": [
+      {
+        "name": "Learner cohorts 2026",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "Onboarding redesign",
+        "type": "Doc"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/cohort-retention-chart.webp",
+    "demoUrl": "/assets/artifacts-demos/cohort-retention-chart.html",
+    "detailRoute": "/brain/artifacts/dashboards/cohort-retention-chart/",
+    "remixRoute": "/brain/artifacts/dashboards/cohort-retention-chart/remix/"
+  },
+  {
+    "id": "year-in-review",
+    "group": "decks",
+    "groupLabel": "Slide decks",
+    "title": "Year in review",
+    "category": "Slides",
+    "subtitle": "The team's 2026 in ten story-style slides, from releases to coffee",
+    "prompt": "Turn Tidepool's 2026 into a story-style year-in-review deck for the whole team.",
+    "builtFrom": [
+      {
+        "name": "2026 releases",
+        "type": "List"
+      },
+      {
+        "name": "Year in numbers",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "#tidepool-team",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/year-in-review.webp",
+    "demoUrl": "/assets/artifacts-demos/year-in-review.html",
+    "detailRoute": "/brain/artifacts/decks/year-in-review/",
+    "remixRoute": "/brain/artifacts/decks/year-in-review/remix/"
+  },
+  {
+    "id": "all-hands-deck",
+    "group": "decks",
+    "groupLabel": "Slide decks",
+    "title": "All-hands deck",
+    "category": "Slides",
+    "subtitle": "The quarter's wins, one miss, and three bets for the all-hands",
+    "prompt": "Turn our Q3 results into an all-hands deck for Priya, with the wins, the miss, and our Q4 bets.",
+    "builtFrom": [
+      {
+        "name": "Q3 company metrics",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "Q3 all-hands notes",
+        "type": "Doc"
+      },
+      {
+        "name": "Q4 bets",
+        "type": "List"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/all-hands-deck.webp",
+    "demoUrl": "/assets/artifacts-demos/all-hands-deck.html",
+    "detailRoute": "/brain/artifacts/decks/all-hands-deck/",
+    "remixRoute": "/brain/artifacts/decks/all-hands-deck/remix/"
+  },
+  {
+    "id": "webinar-registration-page",
+    "group": "web",
+    "groupLabel": "Web pages",
+    "title": "Webinar registration page",
+    "category": "Landing page",
+    "subtitle": "An event sign-up page where visitors plan their day, then register",
+    "prompt": "Build the registration page for Loudroom Day with the schedule, speakers, venue and ticket prices.",
+    "builtFrom": [
+      {
+        "name": "Loudroom Day brief",
+        "type": "Doc"
+      },
+      {
+        "name": "Loudroom Day sessions",
+        "type": "List"
+      },
+      {
+        "name": "Ticket pricing",
+        "type": "Spreadsheet"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/webinar-registration-page.webp",
+    "demoUrl": "/assets/artifacts-demos/webinar-registration-page.html",
+    "detailRoute": "/brain/artifacts/web/webinar-registration-page/",
+    "remixRoute": "/brain/artifacts/web/webinar-registration-page/remix/"
+  },
+  {
+    "id": "remote-work-guide",
+    "group": "web",
+    "groupLabel": "Web pages",
+    "title": "Remote work guide",
+    "category": "Web page",
+    "subtitle": "A new-hire guide to remote work, with a time zone overlap finder",
+    "prompt": "Turn our remote work policy into a welcome guide for new hires, with a way to find shared hours with teammates.",
+    "builtFrom": [
+      {
+        "name": "Remote work policy",
+        "type": "Doc"
+      },
+      {
+        "name": "Team locations",
+        "type": "Spreadsheet"
+      },
+      {
+        "name": "#ask-people",
+        "type": "Chat"
+      }
+    ],
+    "poster": "/assets/brain-artifacts/gallery-posters/remote-work-guide.webp",
+    "demoUrl": "/assets/artifacts-demos/remote-work-guide.html",
+    "detailRoute": "/brain/artifacts/web/remote-work-guide/",
+    "remixRoute": "/brain/artifacts/web/remote-work-guide/remix/"
+  }
+]

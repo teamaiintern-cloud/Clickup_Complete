@@ -1,0 +1,24 @@
+<svg width="412" height="180" viewBox="0 0 412 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_8_637)">
+<rect width="407.045" height="421.21" rx="172.79" transform="matrix(0.959854 0.280502 -0.390188 0.920735 -96.7823 -43.845)" fill="#0191FF"/>
+<path d="M52.5453 261.842C40.9126 356.559 108.567 439.871 203.656 447.925L292.226 455.426C387.315 463.479 473.83 393.224 485.462 298.506L505.733 133.453C517.366 38.7351 449.712 -44.5771 354.623 -52.6303L266.052 -60.1315C170.964 -68.1848 84.449 2.07046 72.8163 96.7879L52.5453 261.842Z" fill="#6647F0"/>
+<path d="M187.11 70.6684C184.257 93.9011 200.851 114.336 224.175 116.312L572.63 145.823C595.953 147.798 617.174 130.566 620.027 107.333C622.881 84.1002 606.286 63.6651 582.962 61.6898L234.508 32.1786C211.184 30.2032 189.964 47.4357 187.11 70.6684Z" fill="#FF02F0"/>
+<rect width="408.747" height="385.052" rx="126.651" transform="matrix(0.996433 0.0843896 0.121899 -0.992543 106.973 82.9153)" fill="#FC6D2D"/>
+<g filter="url(#filter1_f_8_637)">
+<rect width="314.77" height="379.367" rx="126.651" transform="matrix(0.996433 0.0843896 0.121899 -0.992543 -73.0852 100.273)" fill="#FF02F0"/>
+</g>
+<rect width="407.045" height="299.475" rx="149.737" transform="matrix(0.959854 0.280502 -0.390188 0.920735 -144.282 68.2407)" fill="#0191FF"/>
+</g>
+<defs>
+<filter id="filter0_f_8_637" x="-310.11" y="-384.977" width="1026.4" height="936.971" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="47.9697" result="effect1_foregroundBlur_8_637"/>
+</filter>
+<filter id="filter1_f_8_637" x="-193.191" y="-400.628" width="600.104" height="651.828" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="67.2953" result="effect1_foregroundBlur_8_637"/>
+</filter>
+</defs>
+</svg>

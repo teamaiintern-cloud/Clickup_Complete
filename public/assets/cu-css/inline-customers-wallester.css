@@ -1,0 +1,37 @@
+/* ============================================================
+   GrowthBook A/B Test: Customer Stories Nav CTA Simplification
+   Target URL pattern: /customers/*
+   Use this CSS in GrowthBook's visual editor if you prefer
+   CSS-only for the hiding, and JS-only for the Marketo override
+   ============================================================ */
+
+/* Hide the Login link in nav */
+nav a[href*="app.clickup.com/login"] {
+  display: none !important;
+}
+
+/* Hide the Sign Up button (last button in nav CTA container) */
+nav > div > div:last-child > button:last-of-type {
+  display: none !important;
+}
+
+/* Make "Get a Demo" button more prominent as the sole CTA */
+nav > div > div:last-child > button:first-of-type {
+  background-color: #1B1B1B !important;
+  color: #FFFFFF !important;
+  padding: 10px 24px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  border: none !important;
+}
+
+nav > div > div:last-child > button:first-of-type:hover {
+  background-color: #333333 !important;
+}
+
+
+
+#SGnBRFTn6yyMrShUDxJi7 {
+ margin-top: 20px;
+}
+

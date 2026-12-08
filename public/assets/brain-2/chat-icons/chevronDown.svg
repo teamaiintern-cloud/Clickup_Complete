@@ -1,0 +1,5 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="chevron-down">
+<path id="fill" fill-rule="evenodd" clip-rule="evenodd" d="M7 9.91667C6.84529 9.91667 6.69692 9.85521 6.58752 9.74581L3.08752 6.24581C2.85972 6.01801 2.85972 5.64866 3.08752 5.42086C3.31533 5.19305 3.68467 5.19305 3.91248 5.42085L7 8.50838L10.0875 5.42086C10.3153 5.19305 10.6847 5.19305 10.9125 5.42086C11.1403 5.64866 11.1403 6.01801 10.9125 6.24581L7.41248 9.74581C7.30308 9.85521 7.15471 9.91667 7 9.91667Z" fill="var(--fill-0, #838383)"/>
+</g>
+</svg>

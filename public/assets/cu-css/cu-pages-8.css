@@ -1,0 +1,369 @@
+/* ============================================================================
+   Overrides & interactive states for the 8 new ClickUp & Developer Docs pages
+   Scoped via .cu-dark-chrome / page root selectors so existing pages stay intact
+   ============================================================================ */
+
+/* Dark header & footer chrome for dark-themed ClickUp v5 / Brain marketing pages */
+.cu-dark-chrome nav[data-testid="cu-navigation"] {
+  --navigation-background: rgba(10, 10, 14, 0.85);
+  background: rgba(10, 10, 14, 0.85) !important;
+  color: #f4f4f5 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._backdrop_1rayg_53 {
+  background: rgba(10, 10, 14, 0.88) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._logoButton_1rayg_87 svg path[fill="#202020"] {
+  fill: #ffffff !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownButton_3l6hm_4,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._navLink_1rayg_106,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._navButton_1rayg_106,
+.cu-dark-chrome nav[data-testid="cu-navigation"] a[data-testid="ui-link"]:not(._dropdownOverlay_1kibj_41 a),
+.cu-dark-chrome nav[data-testid="cu-navigation"] button:not(._dropdownOverlay_1kibj_41 button) {
+  color: rgba(244, 244, 245, 0.9) !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] a[href="/signup/"],
+.cu-dark-chrome nav[data-testid="cu-navigation"] a[data-segment-button-clicked="Sign Up"] {
+  background: #ffffff !important;
+  color: #09090b !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] a[href="/login/"],
+.cu-dark-chrome nav[data-testid="cu-navigation"] a[data-segment-button-clicked="Login"] {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 {
+  background: #141418 !important;
+  color: #f4f4f5 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 a,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 h3,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 ._platformTitle_1kibj_195,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 ._productTitle_1kibj_216 {
+  color: #f4f4f5 !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 ._platformDescription_1kibj_200,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._dropdownOverlay_1kibj_41 ._columnHeaderTitle_1kibj_239 {
+  color: rgba(244, 244, 245, 0.6) !important;
+}
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._hamburger_1rayg_220,
+.cu-dark-chrome nav[data-testid="cu-navigation"] ._mobileToggle_1rayg_220 {
+  color: #ffffff !important;
+}
+
+/* Dark Footer chrome matching ClickUp dark marketing pages */
+.cu-dark-chrome [data-testid="bottom-navigation"],
+.cu-dark-chrome [data-testid="bottom-navigation"] ._body_zldxp_60 {
+  background: #09090b !important;
+  color: #a1a1aa !important;
+  border-top-color: rgba(255, 255, 255, 0.08) !important;
+}
+.cu-dark-chrome [data-testid="bottom-navigation"] svg path[fill="#202020"] {
+  fill: #ffffff !important;
+}
+.cu-dark-chrome [data-testid="bottom-navigation"] h2,
+.cu-dark-chrome [data-testid="bottom-navigation"] h3,
+.cu-dark-chrome [data-testid="bottom-navigation"] ._columnTitle_sq22o_103,
+.cu-dark-chrome [data-testid="bottom-navigation"] button {
+  color: #f4f4f5 !important;
+}
+.cu-dark-chrome [data-testid="bottom-navigation"] a,
+.cu-dark-chrome [data-testid="bottom-navigation"] span {
+  color: rgba(244, 244, 245, 0.65) !important;
+}
+.cu-dark-chrome [data-testid="bottom-navigation"] a:hover {
+  color: #ffffff !important;
+}
+.cu-dark-chrome [data-testid="bottom-navigation"] img[src*="logo-icon-"],
+.cu-dark-chrome [data-testid="bottom-navigation"] img[src*="cert-"],
+.cu-dark-chrome [data-testid="bottom-navigation"] img[src*="compliance"] {
+  filter: invert(1) brightness(1.8);
+}
+
+/* Ensure zero horizontal overflow and crisp reveals across all 8 pages */
+.brain-cloud-agents-page,
+.BrainAutopilotAgents_wrapper__GEIFm,
+.BrainSubagents_page__hLgY1,
+.BrainWorkflows_landingApp__2vAEq,
+.BrainBrowserAutomation_page__ShfPP,
+.solutions-process-miner,
+#custom-apps-port {
+  overflow-x: clip;
+}
+
+/* Brain Subagents & Browser Automation hero video clips */
+.bsa-hero__clip,
+.bba-hero__clip,
+.Hero_image__cYEvA {
+  opacity: 1 !important;
+}
+
+/* Agent Workflows reveals & interactive storyboard */
+.awf-reveal,
+.awf-stage-wrap .awf-stage,
+.awf-stage-wrap .awf-stage-glow {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Ensure content-visibility:auto never hides off-screen sections during fullPage paint */
+.solutions-process-miner section,
+.solutions-process-miner .c3rd-section,
+.solutions-process-miner .pm-legacy-section,
+.solutions-process-miner .asd-root,
+.solutions-process-miner .pm-cta,
+.BrainWorkflows_landingApp__2vAEq section,
+.BrainWorkflows_landingApp__2vAEq .awf-section {
+  content-visibility: visible !important;
+  contain-intrinsic-size: auto !important;
+}
+
+/* Process Miner scroll reveals & interactive diagram visibility */
+.solutions-process-miner .rv,
+.solutions-process-miner .pm-cta .rv,
+.solutions-process-miner .f4-reveal,
+.solutions-process-miner .f2-reveal,
+.solutions-process-miner .f5-dot,
+.solutions-process-miner .f5-curve-area,
+.solutions-process-miner .f5-leader,
+.solutions-process-miner .pm-dx-chip,
+.solutions-process-miner .pm-dx-wire {
+  opacity: 1 !important;
+  transform: none !important;
+  grid-template-rows: 1fr !important;
+}
+.solutions-process-miner [class*="reflectionSvg"],
+.solutions-process-miner [class*="reflectionDots"],
+.solutions-process-miner [class*="auditLogTrack"] {
+  visibility: visible !important;
+}
+
+/* Custom Apps hero iframe container + preview modal */
+#custom-apps-port .hl-embed-frame,
+#custom-apps-port .hl-hero-stage {
+  background: #0d0c12;
+}
+#custom-apps-modal[hidden] {
+  display: none !important;
+}
+#custom-apps-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  background: rgba(9, 9, 12, 0.96);
+  backdrop-filter: blur(14px);
+  color: #ffffff;
+}
+#custom-apps-modal .cam-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+#custom-apps-modal .cam-meta h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+#custom-apps-modal .cam-meta p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #a1a1aa;
+}
+#custom-apps-modal .cam-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#custom-apps-modal .cam-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+#custom-apps-modal .cam-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+#custom-apps-modal .cam-body {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+#custom-apps-modal .cam-card {
+  max-width: 980px;
+  width: 100%;
+  background: #14131a;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+}
+#custom-apps-modal .cam-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 62vh;
+  object-fit: cover;
+}
+#custom-apps-modal .cam-info {
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* ClickUp Developer Docs (/docs/connect-an-ai-assistant-to-clickups-mcp-server/) */
+body.is-hub-themed {
+  overflow-x: clip;
+}
+html[data-color-mode="dark"] body.is-hub-themed {
+  background: #0d1117;
+  color: #e6edf3;
+}
+.rm-Docs-copyFeedback {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+/* Quick Search Modal for Docs Ctrl+K */
+#docs-search-modal[hidden] {
+  display: none !important;
+}
+#docs-search-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 10vh;
+}
+#docs-search-modal .dsm-dialog {
+  width: min(560px, 92vw);
+  background: #ffffff;
+  color: #18181b;
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+#docs-search-modal input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-bottom: 1px solid #e4e4e7;
+  font-size: 15px;
+  outline: none;
+}
+#docs-search-modal ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px;
+  max-height: 320px;
+  overflow: auto;
+}
+#docs-search-modal li a {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #27272a;
+  text-decoration: none;
+  font-size: 14px;
+}
+#docs-search-modal li a:hover {
+  background: #f4f4f5;
+}
+
+/* Mobile Docs responsive overflow & sidebar drawer */
+@media (max-width: 768px) {
+  .rm-Guides .SuperHubDoc3Z-1XSVTg-Q1,
+  #content.rm-Guides {
+    overflow-x: clip;
+  }
+}
+
+/* Overflow & animation states for the 10 new ClickUp & State of AI pages */
+.brain-max-control,
+.BrainAiNotetaker_wrapper__zJDWj,
+.BrainVoice_page__lvuxI,
+#bis-port,
+.cu-context-engine-page,
+.BrainSearch_wrapper__mp0av,
+.BrainProjects_page__aKY8b,
+.CreativeStudio_page__uxP_Z,
+.cu-labs-page {
+  overflow-x: clip;
+}
+#bis-port.bis-paused *,
+.cu-labs-page.labs-calm * {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+.workgeistPage {
+  overflow-x: clip;
+}
+
+/* Overflow, paused animations & interactive controls for the 22 Feature pages */
+.V3Layout_wrapper__NS50P,
+.Chat_wrapper__ua6IF,
+#sheets-port {
+  overflow-x: clip;
+}
+#sheets-port.bis-paused * {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+.cu-local-video-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.cu-local-video-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(123, 104, 238, 0.55) !important;
+}
+.cu-local-video-card.is-preview-active {
+  box-shadow: 0 0 0 2px rgba(123, 104, 238, 0.75);
+}
+.sh-editable-cell.is-cell-active {
+  outline: 2px solid #22c55e;
+  outline-offset: 2px;
+}
+
+/* Custom Apps modal empty img guard */
+#cam-img:not([src]) {
+  display: none !important;
+}
+
+/* Compare pages smooth IntersectionObserver scroll-reveal animations */
+.ComparePage_root__f80d_ .cmp-reveal.is-in,
+.ComparePage_root__f80d_ [data-reveal][data-in],
+.ComparePage_root__f80d_ .cmp-reveal.is-in .cmp-stage-content > .cmp-win,
+.ComparePage_root__f80d_ .cmp-reveal.is-in .cmp-stage-note,
+.ComparePage_root__f80d_ .cmp-reveal.is-in [data-rise],
+.ComparePage_root__f80d_ .cmp-reveal.is-in [data-pop],
+.ComparePage_root__f80d_ .cmp-reveal.is-in [data-grow],
+.ComparePage_root__f80d_ .cu-revealed {
+  opacity: 1 !important;
+  transform: none !important;
+}

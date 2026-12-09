@@ -8,7 +8,7 @@ const compiling = process.env.NEXT_BUILD_PHASE === "compile";
 const nextConfig = {
   productionBrowserSourceMaps: false,
   outputFileTracingExcludes: {
-    "*": ["./marketing-pages/**/*", "./public/assets/**/*", "./node_modules/@swc/**", "./node_modules/webpack//**"],
+    "*": ["./marketing-pages/**/*", "./public/assets/**/*", "./node_modules/webpack//**"],
   },
   experimental: {
     cpus: 1,

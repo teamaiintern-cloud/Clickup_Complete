@@ -47,7 +47,7 @@
     "date-fns": "^4.4.0",
     "lucide-react": "^1.88.0",
     "motion": "^15.0.1",
-    "next": "15.0.3",
+    "next": "15.0.7",
     "nodemailer": "^6.10.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
